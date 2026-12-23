@@ -382,4 +382,9 @@ install(DIRECTORY
 ament_export_include_directories(include)
 ament_export_libraries(${library_name})
 ament_export_dependencies(rosidl_default_runtime)
+
+install(FILES LICENSE
+  DESTINATION share/${PROJECT_NAME}
+)
+
 ament_package()
